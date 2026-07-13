@@ -15,32 +15,39 @@ const Leadership = () => {
         "BNK자산운용 본부장",
         "MDM자산운용 본부장",
         "인마크자산운용 본부장",
-        "신영증권 / 새마을금고중앙회"
+        "신영증권",
+        "새마을금고중앙회"
       ],
-      l1_e_title: "주요 투자 경험",
+      l1_e_title: "주요 투자·운용 경험",
       l1_exp: [
         "국내/외 오피스: 미국 샌프란시스코 Wells Fargo HQ, 영국 JP모건 HQ, 파리 노바티스 HQ, 미국 브루클린 BOA 빌딩, 미국 뉴저지 UBS WM HQ 등",
         "여의도 오피스: HP HQ 본사, BNK타워 매입",
-        "해외 리테일: 호주 시드니 Woolworths HQ, 영국 버밍햄 리테일 매입",
-        "국내 물류센터: 인천 북항 물류센터 선매입"
+        "해외 리테일: 호주 시드니 Woolworths HQ, 영국 버밍햄 리테일 갤러거쇼핑파크 매입",
+        "국내 물류센터: 인천 북항 물류센터 선매입 및 임차인 100% 유치",
+        "해외 부동산 투자 및 국내 개발 프로젝트 투자를 위한 각각 블라인드 펀드 설정 및 운용"
       ],
       l2_role: "Executive Director / 전무",
-      l2_name: "신희용",
+      l2_name: "황규복 (건축기사, 건설안전기사)",
       l2_h_title: "주요 경력",
       l2_history: [
         "엘에스엠인베스트먼트 전무이사 (현재)",
-        "아스트라자산운용 대체투자본부장",
-        "리빙스톤인베스트먼트 대표",
-        "에이아이엠투자운용 투자운용본부장",
-        "제이알투자운용 리츠사업본부 리츠사업1팀장",
-        "지산도시개발 / 새마을금고중앙회"
+        "현대자산운용 PF1본부 본부장/상무",
+        "국제자산운용 리츠사업본부 본부장/상무",
+        "제이알투자운용 리츠사업1본부 본부장/이사",
+        "코리아에셋투자증권 구조화금융본부 이사",
+        "유진자산운용 부동산투자팀 팀장",
+        "CBRE Asset Service 매니저"
       ],
-      l2_e_title: "주요 투자경험",
+      l2_e_title: "주요 투자·운용 경험",
       l2_exp: [
-        "국내/외 오피스: 미국 삼성전자 본사, 대한변호사협회회관, 디큐브시티 오피스",
+        "마포 상수동 도시형생활주택 개발사업 Bridge Loan",
+        "고척동 주상복합 개발사업 Bridge Loan",
+        "신설동 한화생명사옥 매입",
         "호텔/리테일: 쉐라톤호텔 디큐브시티, 현대백화점 디큐브시티점, 청담 피엔폴루스, 호텔스카이파크 명동",
-        "물류/주택: 김포TJ물류센터, 화성동탄/인천공항 뉴스테이(임대주택)",
-        "부동산개발: 하남 미사지구, 송도 타임스페이스 상업용 부동산 신축분양"
+        "동탄현대아이파크 개발신탁 후순위토지대금 구조화 대출",
+        "구로 신라스테이 호텔 선매입",
+        "수원 센터빌딩 매입 및 리모델링 프로젝트",
+        "여의도 미래에셋생명빌딩 재건축 PF 펀드 설정 외 다수 PF 펀드설정"
       ]
     },
     en: {
@@ -63,7 +70,7 @@ const Leadership = () => {
         "Logistics: Incheon North Port Logistics Center"
       ],
       l2_role: "Executive Director",
-      l2_name: "Heeyong Shin",
+      l2_name: "Kyubok Hwang",
       l2_h_title: "Career Highlights",
       l2_history: [
         "Executive Director, LSM Investment (Present)",
@@ -95,7 +102,7 @@ const Leadership = () => {
           <div className="card" style={{ display: 'flex', flexDirection: 'column' }}>
             <div style={{ marginBottom: '2rem', paddingBottom: '1.5rem', borderBottom: '1px solid rgba(198, 168, 124, 0.3)' }}>
               <p style={{ color: 'var(--color-gold)', fontWeight: 600, fontSize: '0.9rem', marginBottom: '0.5rem', textTransform: 'uppercase' }}>{t.l1_role}</p>
-              <h3 style={{ fontSize: '1.8rem', color: 'var(--color-white)' }}>{t.l1_name}</h3>
+              <h3 style={{ fontSize: 'clamp(1.05rem, 3.2vw, 1.5rem)', color: 'var(--color-white)', whiteSpace: 'nowrap' }}>{t.l1_name}</h3>
             </div>
             
             <div style={{ marginBottom: '2rem' }}>
@@ -121,7 +128,7 @@ const Leadership = () => {
           <div className="card" style={{ display: 'flex', flexDirection: 'column' }}>
             <div style={{ marginBottom: '2rem', paddingBottom: '1.5rem', borderBottom: '1px solid rgba(198, 168, 124, 0.3)' }}>
               <p style={{ color: 'var(--color-gold)', fontWeight: 600, fontSize: '0.9rem', marginBottom: '0.5rem', textTransform: 'uppercase' }}>{t.l2_role}</p>
-              <h3 style={{ fontSize: '1.8rem', color: 'var(--color-white)' }}>{t.l2_name}</h3>
+              <h3 style={{ fontSize: 'clamp(1.05rem, 3.2vw, 1.5rem)', color: 'var(--color-white)', whiteSpace: 'nowrap' }}>{t.l2_name}</h3>
             </div>
             
             <div style={{ marginBottom: '2rem' }}>
