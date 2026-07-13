@@ -25,12 +25,12 @@ const TrackRecord = () => {
           image: "/assets/img_p6_2.png"
         },
         {
-          name: "Samsung Electronics America HQ",
-          location: "New Jersey, USA",
-          type: "Office",
-          year: "2020",
-          desc: "삼성전자 미국법인 본사 오피스 매입 운용\n(약 775억원)",
-          image: "/assets/img_p7_1.png"
+          name: "미래에셋생명빌딩",
+          location: "여의도",
+          type: "Development Finance",
+          year: "2014",
+          desc: "미래에셋생명빌딩 재건축사업 PF 한도대출 830억 조성 및 성공적 EXIT",
+          image: "/assets/mirae_asset_life_bldg.png"
         },
         {
           name: "D-Cube City",
@@ -78,12 +78,12 @@ const TrackRecord = () => {
           image: "/assets/img_p6_2.png"
         },
         {
-          name: "Samsung Electronics America HQ",
-          location: "New Jersey, USA",
-          type: "Office",
-          year: "2020",
-          desc: "Acquisition and management of Samsung Electronics America HQ\n(Approx. KRW 77.5 billion)",
-          image: "/assets/img_p7_1.png"
+          name: "Mirae Asset Life Building",
+          location: "Yeouido, Seoul",
+          type: "Development Finance",
+          year: "2014",
+          desc: "Arranged a KRW 83.0 billion PF credit facility for the Mirae Asset Life Building redevelopment project and completed a successful exit",
+          image: "/assets/mirae_asset_life_bldg.png"
         },
         {
           name: "D-Cube City",
