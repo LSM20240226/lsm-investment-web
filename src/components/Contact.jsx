@@ -10,7 +10,7 @@ const Contact = () => {
       get_in_touch: "Get in touch",
       desc: "부동산 투자 및 자산운용과 관련하여 문의사항이 있으시면 아래 연락처로 연락 주시기 바랍니다.",
       l1_name: "이상민 대표 / 대표운용역",
-      l2_name: "신희용 전무 / 책임운용역",
+      l2_name: "황규복 전무 / 책임운용역",
       form_title: "Send a Message",
       name: "Name",
       email: "Email",
@@ -24,7 +24,7 @@ const Contact = () => {
       get_in_touch: "Get in touch",
       desc: "If you have any inquiries regarding real estate investment or asset management, please contact us below.",
       l1_name: "Sangmin Lee, CEO / Lead Portfolio Manager",
-      l2_name: "Heeyong Shin, Executive Director / Portfolio Manager",
+      l2_name: "Kyubok Hwang, Executive Director / Portfolio Manager",
       form_title: "Send a Message",
       name: "Name",
       email: "Email",
@@ -60,7 +60,7 @@ const Contact = () => {
               <div>
                 <h4 style={{ color: 'var(--color-gold)', marginBottom: '0.5rem', fontSize: '1.1rem' }}>{t.l2_name}</h4>
                 <p style={{ display: 'flex', alignItems: 'center', gap: '0.8rem' }}>
-                  <span style={{opacity: 0.5}}>E</span> <a href="mailto:heeyong.shin@lsminvest.com" style={{ color: 'var(--color-text-muted)' }}>heeyong.shin@lsminvest.com</a>
+                  <span style={{opacity: 0.5}}>E</span> <a href="mailto:kyubok.hwang@lsminvest.com" style={{ color: 'var(--color-text-muted)' }}>kyubok.hwang@lsminvest.com</a>
                 </p>
               </div>
             </div>
