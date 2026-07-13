@@ -1,0 +1,18 @@
+{
+  "projects": {
+    "default": "lsm-home-page"
+  },
+  "targets": {
+    "lsm-home-page": {
+      "hosting": {
+        "home": [
+          "lsm-home-page"
+        ],
+        "investment": [
+          "lsm-investment"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
